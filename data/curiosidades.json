@@ -1,0 +1,308 @@
+{
+  "AG": {
+    "capital": "Saint John's",
+    "dato_curioso": "Antigua y Barbuda tiene supuestamente 365 playas, una para cada día del año. Es una de las naciones con menor densidad de población del Caribe.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "AI": {
+    "capital": "The Valley",
+    "dato_curioso": "Anguila es una isla de coral casi plana, sin ríos, famosa por sus playas de arena blanca y por no tener ningún semáforo en toda la isla.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "AR": {
+    "capital": "Buenos Aires",
+    "dato_curioso": "Argentina alberga el Aconcagua, la montaña más alta de América y del hemisferio sur, con 6.961 metros. El tango nació en los barrios portuarios de Buenos Aires a finales del siglo XIX.",
+    "idioma": "Español",
+    "moneda": "Peso argentino"
+  },
+  "AW": {
+    "capital": "Oranjestad",
+    "dato_curioso": "Aruba está fuera del llamado 'cinturón de huracanes', lo que le da un clima seco y soleado casi todo el año, con apenas 20 pulgadas de lluvia anual.",
+    "idioma": "Neerlandés, papiamento",
+    "moneda": "Florín arubeño"
+  },
+  "BB": {
+    "capital": "Bridgetown",
+    "dato_curioso": "Barbados fue la primera nación caribeña en tener una liga organizada de cricket y es la tierra natal de la cantante Rihanna. Se convirtió en república en 2021, separándose de la monarquía británica.",
+    "idioma": "Inglés",
+    "moneda": "Dólar de Barbados"
+  },
+  "BM": {
+    "capital": "Hamilton",
+    "dato_curioso": "Bermudas no está en el Caribe sino en el Atlántico Norte. Es célebre por sus playas de arena rosada, coloreada por conchas microscópicas de foraminíferos.",
+    "idioma": "Inglés",
+    "moneda": "Dólar de Bermudas"
+  },
+  "BO": {
+    "capital": "Sucre (capital constitucional) / La Paz (sede de gobierno)",
+    "dato_curioso": "Bolivia tiene dos capitales y tiene el mayor salar del mundo, el Salar de Uyuni, que en época de lluvias se convierte en el espejo natural más grande del planeta.",
+    "idioma": "Español, quechua, aimara y otras 34 lenguas oficiales",
+    "moneda": "Boliviano"
+  },
+  "BR": {
+    "capital": "Brasilia",
+    "dato_curioso": "Brasil concentra cerca del 60% de la selva amazónica y es el único país de habla portuguesa de América. Su costa se extiende por más de 7.000 kilómetros de playas.",
+    "idioma": "Portugués",
+    "moneda": "Real brasileño"
+  },
+  "BS": {
+    "capital": "Nassau",
+    "dato_curioso": "Bahamas está formado por más de 700 islas y cayos, aunque solo unas 30 están habitadas. Alberga el 'Dean's Blue Hole', uno de los agujeros azules submarinos más profundos del mundo.",
+    "idioma": "Inglés",
+    "moneda": "Dólar bahameño"
+  },
+  "BZ": {
+    "capital": "Belmopán",
+    "dato_curioso": "Belice protege la segunda barrera de coral más grande del mundo después de la Gran Barrera australiana, y es el único país centroamericano donde el inglés es idioma oficial.",
+    "idioma": "Inglés",
+    "moneda": "Dólar beliceño"
+  },
+  "CA": {
+    "capital": "Ottawa",
+    "dato_curioso": "Canadá tiene la costa más larga del mundo, con más de 200.000 km, y alberga más lagos que el resto de países del mundo juntos.",
+    "idioma": "Inglés, francés",
+    "moneda": "Dólar canadiense"
+  },
+  "CL": {
+    "capital": "Santiago",
+    "dato_curioso": "Chile se extiende más de 4.300 km de norte a sur, apenas 350 km en su punto más ancho. El desierto de Atacama, el más árido del mundo, convive con glaciares patagónicos en el mismo país.",
+    "idioma": "Español",
+    "moneda": "Peso chileno"
+  },
+  "CO": {
+    "capital": "Bogotá",
+    "dato_curioso": "Colombia es el país con mayor diversidad de aves y orquídeas del planeta, y el segundo en biodiversidad total después de Brasil, a pesar de tener una fracción de su tamaño.",
+    "idioma": "Español",
+    "moneda": "Peso colombiano"
+  },
+  "CR": {
+    "capital": "San José",
+    "dato_curioso": "Costa Rica abolió su ejército en 1948 y hoy genera más del 98% de su electricidad con fuentes renovables. Alberga cerca del 5% de la biodiversidad mundial.",
+    "idioma": "Español",
+    "moneda": "Colón costarricense"
+  },
+  "CU": {
+    "capital": "La Habana",
+    "dato_curioso": "Cuba es el archipiélago más grande del Caribe. La Habana Vieja, con su arquitectura colonial, es Patrimonio de la Humanidad por la UNESCO desde 1982.",
+    "idioma": "Español",
+    "moneda": "Peso cubano"
+  },
+  "CW": {
+    "capital": "Willemstad",
+    "dato_curioso": "El casco histórico de Willemstad, con sus fachadas de colores vivos junto al mar, es Patrimonio de la Humanidad por la UNESCO.",
+    "idioma": "Neerlandés, papiamento",
+    "moneda": "Florín antillano neerlandés"
+  },
+  "DM": {
+    "capital": "Roseau",
+    "dato_curioso": "Dominica se conoce como la 'Isla de la Naturaleza del Caribe' por sus más de 365 ríos y sus bosques tropicales prácticamente intactos.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "DO": {
+    "capital": "Santo Domingo",
+    "dato_curioso": "Santo Domingo es la ciudad más antigua fundada por europeos en América, de 1496, y conserva la primera catedral y universidad del continente.",
+    "idioma": "Español",
+    "moneda": "Peso dominicano"
+  },
+  "EC": {
+    "capital": "Quito",
+    "dato_curioso": "Ecuador debe su nombre a la línea ecuatorial que lo atraviesa. Las Islas Galápagos, parte de su territorio, inspiraron a Charles Darwin la teoría de la evolución.",
+    "idioma": "Español",
+    "moneda": "Dólar estadounidense"
+  },
+  "FK": {
+    "capital": "Stanley",
+    "dato_curioso": "Las Islas Malvinas albergan una de las mayores concentraciones de vida silvestre marina del Atlántico Sur, con grandes colonias de pingüinos.",
+    "idioma": "Inglés",
+    "moneda": "Libra malvinense"
+  },
+  "GD": {
+    "capital": "Saint George's",
+    "dato_curioso": "Granada es conocida como la 'Isla de las Especias' por ser uno de los mayores productores mundiales de nuez moscada.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "GF": {
+    "capital": "Cayena",
+    "dato_curioso": "La Guayana Francesa alberga el Centro Espacial de Kourou, uno de los puertos espaciales más activos del mundo, elegido por su cercanía al ecuador.",
+    "idioma": "Francés",
+    "moneda": "Euro"
+  },
+  "GL": {
+    "capital": "Nuuk",
+    "dato_curioso": "Groenlandia es la isla no continental más grande del mundo, aunque más del 80% de su superficie está cubierta por una capa de hielo permanente.",
+    "idioma": "Groenlandés, danés",
+    "moneda": "Corona danesa"
+  },
+  "GP": {
+    "capital": "Basse-Terre",
+    "dato_curioso": "Guadalupe tiene forma de mariposa, formada por dos islas separadas por un estrecho canal de manglares, y alberga un volcán activo, La Soufrière.",
+    "idioma": "Francés",
+    "moneda": "Euro"
+  },
+  "GT": {
+    "capital": "Ciudad de Guatemala",
+    "dato_curioso": "Guatemala fue el corazón de la civilización maya. Tikal, una de sus ciudades antiguas, es hoy Patrimonio de la Humanidad rodeado de selva.",
+    "idioma": "Español (y 24 lenguas mayas)",
+    "moneda": "Quetzal"
+  },
+  "GY": {
+    "capital": "Georgetown",
+    "dato_curioso": "Guyana es el único país sudamericano con el inglés como idioma oficial y alberga las Cataratas Kaieteur, una de las cascadas de caída libre más altas del mundo.",
+    "idioma": "Inglés",
+    "moneda": "Dólar guyanés"
+  },
+  "HN": {
+    "capital": "Tegucigalpa",
+    "dato_curioso": "Honduras protege la Barrera de Coral Mesoamericana en sus Islas de la Bahía, uno de los mejores destinos de buceo del Caribe.",
+    "idioma": "Español",
+    "moneda": "Lempira"
+  },
+  "HT": {
+    "capital": "Puerto Príncipe",
+    "dato_curioso": "Haití fue en 1804 la primera nación de América Latina en independizarse y la primera república liderada por personas negras libres en el mundo.",
+    "idioma": "Francés, criollo haitiano",
+    "moneda": "Gourde"
+  },
+  "JM": {
+    "capital": "Kingston",
+    "dato_curioso": "Jamaica es la cuna del reggae y del atletismo de velocidad mundial, hogar de leyendas como Usain Bolt. Sus Montañas Azules producen uno de los cafés más apreciados del mundo.",
+    "idioma": "Inglés",
+    "moneda": "Dólar jamaiquino"
+  },
+  "KN": {
+    "capital": "Basseterre",
+    "dato_curioso": "San Cristóbal y Nieves es el país soberano más pequeño de América, tanto en área como en población.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "KY": {
+    "capital": "George Town",
+    "dato_curioso": "Islas Caimán es uno de los principales destinos de buceo del mundo gracias a la visibilidad de sus aguas, con formaciones como 'Stingray City'.",
+    "idioma": "Inglés",
+    "moneda": "Dólar caimanés"
+  },
+  "LC": {
+    "capital": "Castries",
+    "dato_curioso": "Santa Lucía es la única nación del mundo cuyo nombre honra a una mujer, Santa Lucía de Siracusa. Sus icónicos picos gemelos, los Pitones, son Patrimonio de la Humanidad.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "MQ": {
+    "capital": "Fort-de-France",
+    "dato_curioso": "Martinica fue la tierra natal de Josefina de Beauharnais, futura emperatriz de Francia, y su Montaña Pelée protagonizó una de las erupciones volcánicas más estudiadas del siglo XX.",
+    "idioma": "Francés",
+    "moneda": "Euro"
+  },
+  "MS": {
+    "capital": "Little Bay (Plymouth quedó sepultada por un volcán)",
+    "dato_curioso": "Montserrat es conocida como la 'Esmeralda del Caribe' por su herencia irlandesa; es el único territorio fuera de Irlanda donde el Día de San Patricio es feriado oficial.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "MX": {
+    "capital": "Ciudad de México",
+    "dato_curioso": "México es el país con más sitios Patrimonio de la Humanidad de América y el hogar original del chocolate, el chile, el maíz y el aguacate tal como se conocen hoy en el mundo.",
+    "idioma": "Español",
+    "moneda": "Peso mexicano"
+  },
+  "NI": {
+    "capital": "Managua",
+    "dato_curioso": "Nicaragua es el país más grande de Centroamérica y alberga el Lago de Nicaragua, uno de los pocos lagos de agua dulce del mundo con tiburones.",
+    "idioma": "Español",
+    "moneda": "Córdoba"
+  },
+  "PA": {
+    "capital": "Ciudad de Panamá",
+    "dato_curioso": "El Canal de Panamá conecta los océanos Atlántico y Pacífico y es uno de los mayores logros de ingeniería del siglo XX. Panamá es también el único lugar del mundo donde se puede ver el sol salir por el Pacífico y ponerse por el Atlántico.",
+    "idioma": "Español",
+    "moneda": "Balboa (y dólar estadounidense)"
+  },
+  "PE": {
+    "capital": "Lima",
+    "dato_curioso": "Perú alberga Machu Picchu, la ciudadela inca que nunca fue encontrada por los conquistadores españoles, y tiene una de las gastronomías más reconocidas del mundo.",
+    "idioma": "Español, quechua, aimara",
+    "moneda": "Sol peruano"
+  },
+  "PR": {
+    "capital": "San Juan",
+    "dato_curioso": "Puerto Rico alberga la bahía bioluminiscente de Mosquito Bay, una de las más brillantes del mundo, y El Yunque, el único bosque tropical del Sistema de Bosques Nacionales de EE. UU.",
+    "idioma": "Español, inglés",
+    "moneda": "Dólar estadounidense"
+  },
+  "PY": {
+    "capital": "Asunción",
+    "dato_curioso": "Paraguay es uno de los pocos países bilingües de América donde una lengua indígena, el guaraní, es idioma oficial hablado por la mayoría de la población.",
+    "idioma": "Español, guaraní",
+    "moneda": "Guaraní"
+  },
+  "SR": {
+    "capital": "Paramaribo",
+    "dato_curioso": "Surinam es el país más pequeño de Sudamérica y uno de los más boscosos del mundo: más del 90% de su territorio está cubierto de selva tropical.",
+    "idioma": "Neerlandés",
+    "moneda": "Dólar surinamés"
+  },
+  "SV": {
+    "capital": "San Salvador",
+    "dato_curioso": "El Salvador es el país más pequeño de Centroamérica continental y fue el primero del mundo en adoptar el bitcoin como moneda de curso legal, en 2021.",
+    "idioma": "Español",
+    "moneda": "Dólar estadounidense"
+  },
+  "SX": {
+    "capital": "Philipsburg",
+    "dato_curioso": "San Martín comparte su pequeña isla con territorio francés sin ninguna frontera física, algo único en el Caribe. Su aeropuerto Princess Juliana es famoso por los aviones que sobrevuelan la playa.",
+    "idioma": "Neerlandés, inglés",
+    "moneda": "Florín antillano neerlandés"
+  },
+  "TC": {
+    "capital": "Cockburn Town",
+    "dato_curioso": "Islas Turcas y Caicos protegen la tercera barrera de coral más grande del mundo y son un santuario clave para tortugas marinas.",
+    "idioma": "Inglés",
+    "moneda": "Dólar estadounidense"
+  },
+  "TT": {
+    "capital": "Puerto España",
+    "dato_curioso": "Trinidad y Tobago es cuna del steelpan (tambor de acero), el único instrumento musical acústico inventado en el siglo XX, y de su famoso carnaval.",
+    "idioma": "Inglés",
+    "moneda": "Dólar de Trinidad y Tobago"
+  },
+  "US": {
+    "capital": "Washington D. C.",
+    "dato_curioso": "Estados Unidos alberga el Parque Nacional Yellowstone, el primer parque nacional del mundo, establecido en 1872, y tiene el mayor número de premios Nobel de ciencia de cualquier país.",
+    "idioma": "Inglés (de facto)",
+    "moneda": "Dólar estadounidense"
+  },
+  "UY": {
+    "capital": "Montevideo",
+    "dato_curioso": "Uruguay fue el primer país de América en legalizar el matrimonio igualitario y la producción y venta regulada de cannabis, y genera más del 90% de su electricidad con fuentes renovables.",
+    "idioma": "Español",
+    "moneda": "Peso uruguayo"
+  },
+  "VC": {
+    "capital": "Kingstown",
+    "dato_curioso": "San Vicente y las Granadinas está formado por una isla principal y 32 islas e islotes más pequeños, muchos de ellos destinos de yates de fama mundial.",
+    "idioma": "Inglés",
+    "moneda": "Dólar del Caribe Oriental"
+  },
+  "VE": {
+    "capital": "Caracas",
+    "dato_curioso": "Venezuela alberga el Salto Ángel, la catarata más alta del mundo con 979 metros de caída ininterrumpida, ubicada en el Parque Nacional Canaima.",
+    "idioma": "Español",
+    "moneda": "Bolívar"
+  },
+  "VG": {
+    "capital": "Road Town",
+    "dato_curioso": "Islas Vírgenes Británicas son consideradas la capital mundial de la navegación a vela por sus aguas protegidas y vientos constantes.",
+    "idioma": "Inglés",
+    "moneda": "Dólar estadounidense"
+  },
+  "VI": {
+    "capital": "Charlotte Amalie",
+    "dato_curioso": "Islas Vírgenes de los Estados Unidos albergan el Parque Nacional Virgin Islands, que protege gran parte de la isla de Saint John y sus arrecifes de coral.",
+    "idioma": "Inglés",
+    "moneda": "Dólar estadounidense"
+  }
+}

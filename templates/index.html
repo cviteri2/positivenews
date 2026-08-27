@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Mapa Mundial de Noticias Positivas</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='vendor/leaflet/leaflet.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header class="app-header">
+  <div class="app-header__title">
+    <span class="app-header__emoji" aria-hidden="true">🌎</span>
+    <div>
+      <h1>Mapa Mundial de Noticias Positivas</h1>
+      <p>Buenas noticias, verificadas cada semana, país por país.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="map"></div>
+</main>
+
+<div id="split-view" class="split-view" hidden aria-hidden="true">
+  <div class="split-view__backdrop" id="split-view-backdrop"></div>
+  <div class="split-view__panel" role="dialog" aria-modal="true" aria-labelledby="split-view-country-name">
+    <div class="split-view__header">
+      <img id="split-view-flag" class="split-view__flag" alt="">
+      <div class="split-view__title">
+        <h2 id="split-view-country-name">—</h2>
+        <p id="split-view-country-sub"></p>
+      </div>
+      <button id="split-view-close" class="split-view__close" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="split-view__body">
+      <section class="split-view__column" id="col-curiosidades">
+        <h3>Datos curiosos</h3>
+        <div class="split-view__content" id="content-curiosidades"></div>
+      </section>
+      <section class="split-view__column" id="col-noticias">
+        <h3>Noticias positivas de la semana</h3>
+        <div class="split-view__content" id="content-noticias"></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='vendor/leaflet/leaflet.js') }}"></script>
+<script src="{{ url_for('static', filename='js/map.js') }}"></script>
+</body>
+</html>
