@@ -1,0 +1,206 @@
+{
+  "AG": {
+    "fips_10": "AC",
+    "nombre": "Antigua y Barbuda"
+  },
+  "AI": {
+    "fips_10": "AV",
+    "nombre": "Anguila"
+  },
+  "AR": {
+    "fips_10": "AR",
+    "nombre": "Argentina"
+  },
+  "AW": {
+    "fips_10": "AA",
+    "nombre": "Aruba"
+  },
+  "BB": {
+    "fips_10": "BB",
+    "nombre": "Barbados"
+  },
+  "BM": {
+    "fips_10": "BD",
+    "nombre": "Bermudas"
+  },
+  "BO": {
+    "fips_10": "BL",
+    "nombre": "Bolivia"
+  },
+  "BR": {
+    "fips_10": "BR",
+    "nombre": "Brasil"
+  },
+  "BS": {
+    "fips_10": "BF",
+    "nombre": "Bahamas"
+  },
+  "BZ": {
+    "fips_10": "BH",
+    "nombre": "Belice"
+  },
+  "CA": {
+    "fips_10": "CA",
+    "nombre": "Canadá"
+  },
+  "CL": {
+    "fips_10": "CI",
+    "nombre": "Chile"
+  },
+  "CO": {
+    "fips_10": "CO",
+    "nombre": "Colombia"
+  },
+  "CR": {
+    "fips_10": "CS",
+    "nombre": "Costa Rica"
+  },
+  "CU": {
+    "fips_10": "CU",
+    "nombre": "Cuba"
+  },
+  "CW": {
+    "fips_10": "NT",
+    "nombre": "Curazao"
+  },
+  "DM": {
+    "fips_10": "DO",
+    "nombre": "Dominica"
+  },
+  "DO": {
+    "fips_10": "DR",
+    "nombre": "República Dominicana"
+  },
+  "EC": {
+    "fips_10": "EC",
+    "nombre": "Ecuador"
+  },
+  "FK": {
+    "fips_10": "FK",
+    "nombre": "Islas Malvinas"
+  },
+  "GD": {
+    "fips_10": "GJ",
+    "nombre": "Granada"
+  },
+  "GF": {
+    "fips_10": "FG",
+    "nombre": "Guayana Francesa"
+  },
+  "GL": {
+    "fips_10": "GL",
+    "nombre": "Groenlandia"
+  },
+  "GP": {
+    "fips_10": "GP",
+    "nombre": "Guadalupe"
+  },
+  "GT": {
+    "fips_10": "GT",
+    "nombre": "Guatemala"
+  },
+  "GY": {
+    "fips_10": "GY",
+    "nombre": "Guyana"
+  },
+  "HN": {
+    "fips_10": "HO",
+    "nombre": "Honduras"
+  },
+  "HT": {
+    "fips_10": "HA",
+    "nombre": "Haití"
+  },
+  "JM": {
+    "fips_10": "JM",
+    "nombre": "Jamaica"
+  },
+  "KN": {
+    "fips_10": "SC",
+    "nombre": "San Cristóbal y Nieves"
+  },
+  "KY": {
+    "fips_10": "CJ",
+    "nombre": "Islas Caimán"
+  },
+  "LC": {
+    "fips_10": "ST",
+    "nombre": "Santa Lucía"
+  },
+  "MQ": {
+    "fips_10": "MB",
+    "nombre": "Martinica"
+  },
+  "MS": {
+    "fips_10": "MH",
+    "nombre": "Montserrat"
+  },
+  "MX": {
+    "fips_10": "MX",
+    "nombre": "México"
+  },
+  "NI": {
+    "fips_10": "NU",
+    "nombre": "Nicaragua"
+  },
+  "PA": {
+    "fips_10": "PM",
+    "nombre": "Panamá"
+  },
+  "PE": {
+    "fips_10": "PE",
+    "nombre": "Perú"
+  },
+  "PR": {
+    "fips_10": "RQ",
+    "nombre": "Puerto Rico"
+  },
+  "PY": {
+    "fips_10": "PA",
+    "nombre": "Paraguay"
+  },
+  "SR": {
+    "fips_10": "NS",
+    "nombre": "Surinam"
+  },
+  "SV": {
+    "fips_10": "ES",
+    "nombre": "El Salvador"
+  },
+  "SX": {
+    "fips_10": "NT",
+    "nombre": "San Martín"
+  },
+  "TC": {
+    "fips_10": "TK",
+    "nombre": "Islas Turcas y Caicos"
+  },
+  "TT": {
+    "fips_10": "TD",
+    "nombre": "Trinidad y Tobago"
+  },
+  "US": {
+    "fips_10": "US",
+    "nombre": "Estados Unidos"
+  },
+  "UY": {
+    "fips_10": "UY",
+    "nombre": "Uruguay"
+  },
+  "VC": {
+    "fips_10": "VC",
+    "nombre": "San Vicente y las Granadinas"
+  },
+  "VE": {
+    "fips_10": "VE",
+    "nombre": "Venezuela"
+  },
+  "VG": {
+    "fips_10": "VI",
+    "nombre": "Islas Vírgenes Británicas"
+  },
+  "VI": {
+    "fips_10": "VQ",
+    "nombre": "Islas Vírgenes de los Estados Unidos"
+  }
+}

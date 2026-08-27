@@ -1,0 +1,46 @@
+{
+  "semana_inicio": "2026-08-24",
+  "generado_en": "2026-08-24T06:00:00Z",
+  "paises": {
+    "EC": {
+      "noticias": [
+        {
+          "titulo": "Ecuador reduce la deforestación en la Amazonía a su nivel más bajo en una década",
+          "resumen": "Un nuevo informe satelital muestra una caída sostenida de la tala ilegal en la región amazónica ecuatoriana, atribuida a programas de vigilancia comunitaria y pago por servicios ambientales. Organizaciones ambientales destacan el modelo como replicable en otros países de la cuenca.",
+          "fuente": "El Universo",
+          "url": "https://www.eluniverso.com/",
+          "tono": 6.4
+        },
+        {
+          "titulo": "Quito estrena su primera línea de buses eléctricos de gran capacidad",
+          "resumen": "La capital ecuatoriana incorporó una nueva flota de buses eléctricos que reducirá miles de toneladas de emisiones al año. El proyecto se financió con cooperación internacional y crea decenas de empleos técnicos locales.",
+          "fuente": "Primicias",
+          "url": "https://www.primicias.ec/",
+          "tono": 5.8
+        }
+      ]
+    },
+    "MX": {
+      "noticias": [
+        {
+          "titulo": "México alcanza récord de energía solar instalada en lo que va del año",
+          "resumen": "El país sumó nueva capacidad fotovoltaica en el norte, superando las metas trazadas para 2026. El sector genera empleo en comunidades rurales y reduce la dependencia de combustibles fósiles importados.",
+          "fuente": "El Economista",
+          "url": "https://www.eleconomista.com.mx/",
+          "tono": 6.1
+        }
+      ]
+    },
+    "US": {
+      "noticias": [
+        {
+          "titulo": "Un programa comunitario en Detroit rescata miles de viviendas del abandono",
+          "resumen": "Voluntarios y gobierno local restauraron cientos de casas vacías en barrios históricos, devolviendo vivienda asequible a familias jóvenes. El programa ya se estudia como modelo en otras ciudades del Medio Oeste.",
+          "fuente": "Associated Press",
+          "url": "https://apnews.com/",
+          "tono": 5.5
+        }
+      ]
+    }
+  }
+}
